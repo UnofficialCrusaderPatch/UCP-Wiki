@@ -2,11 +2,11 @@
 
 The AI's behavior is more than just a list of parameters; it's a system of priorities and states. Understanding these systems is key to creating a believable and effective custom AI.
 
+Every value named here is listed in [AI Character Parameters (AIC)](AI-Character-Parameters.md). Edit them with the [AI Toolkit](https://github.com/Schlossgespensty/AI-Toolkit/releases/latest).
+
 ## Unit Recruitment Logic
 
-The AI recruits units based on a priority system, regardless of the probabilities you set in the AIC.
-
-**The absolute priority is always Sortie units.** If the AI needs to respond to an attack on its economy, it will recruit its defined `SortieUnitRanged` and `SortieUnitMelee` above all else.
+**Sortie units come first.** If the AI needs to respond to an attack on its economy, it recruits its `SortieUnitRanged` and `SortieUnitMelee` before anything else. This order is not confirmed yet.
 
 ### Recruitment States and Probabilities
 
@@ -16,12 +16,22 @@ After its initial castle is built and basic defenses are up, the AI enters a rec
 * `RecruitProbRaid...`
 * `RecruitProbAttack...`
 
-These three probabilities for a given state (e.g., `Default`) should sum to 100. The AI "rolls a die" to pick a category, then attempts to recruit a unit from the corresponding list (`DefUnit1-8`, `RaidUnit1-8`, etc.). It tries to recruit from the top of the list down, skipping any unit it cannot afford.
+These three probabilities for a given state (e.g., `Default`) must add up to 100. The AI "rolls a die" to pick a category, then attempts to recruit a unit from the corresponding list (`DefUnit1-8`, `RaidUnit1-8`, etc.). It tries to recruit from the top of the list down, skipping any unit it cannot afford.
+
+With the **AIC Tactics** module, a personality can add a fourth category, sorties, and change the shares by situation. See the AIC Tactics section of [AI Character Parameters](AI-Character-Parameters.md).
 
 ### Gold and Recruitment Speed
 
-* **`RecruitGoldThreshold`**: This is a critical parameter. If the AI's gold is below this threshold, it will **stop recruiting** any units for its main defensive or attack armies. It will *only* recruit sortie units and build resource buildings. This is often used to ensure Crusader lords have enough gold for workshops.
+* **`RecruitGoldThreshold`**: Each month, the AI checks its gold. Only when it has more gold than this value does it allow spending on its armies. Raids are the exception. Use it to make sure a lord keeps enough gold for its economy and workshops.
 * **`RecruitInterval`**: This controls the speed of recruitment. A higher value means the AI recruits more slowly. Vanilla values are typically low (0-8).
+
+### The Attack Army
+
+The attack army has roles: engineers, moat diggers, vanguard, assassins, laddermen, tunnelers, patrol, backup, engage, siege guards and the main army. Each role has its own unit and limit.
+
+Each time the AI recruits for its attack army, it picks at random one role that is still below its limit. When every role is full, it recruits its main units, `AttUnitMain1` to `AttUnitMain4`, in turn and without a limit.
+
+`AttMaxDefault` is the limit of the main army while the other roles fill up. With `AttMaxDefault: 0`, the AI fills every other role first and then keeps recruiting main units without a limit, so its army keeps growing late in the game.
 
 ## Resource Management
 
