@@ -75,6 +75,17 @@ To provide flexibility, demands can be either **required** or **suggested**.
 * `required-*`: This is a hard requirement. If two active extensions have conflicting `required-` demands for the same option, the UCP will throw an error.
 * `suggested-*`: This acts as a new default value. It can be overridden by other suggestions higher in the load order or by any `required-` demand.
 
+### What Players See
+
+A `required-` value is locked in the launcher's **Customisations**, and the launcher tells the player which extension requires which value.
+
+When a player's saved setting differs from a required value, the launcher changes the saved setting to the required value and lists each change as *old → new*, with the extension that requires it:
+
+* before the player activates or upgrades your extension (**Required settings will change**), and
+* when a saved setup loads (**Loaded settings changed**).
+
+The saved setting keeps the required value, even after your extension is removed again. The player's guide to this is in the [Configuration Guide](../../User-Guides/Getting-Started/Configuration-Guide.md).
+
 ### Example `config.yml`
 
 Imagine a plugin "MyBalancePack" that depends on "myModule" from the example above. It wants to force the slider to be between 80 and 100, and suggests a default value of 90.
