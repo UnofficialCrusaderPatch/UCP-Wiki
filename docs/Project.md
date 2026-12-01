@@ -10,8 +10,7 @@ The roadmap is structured by importance, with key strategic initiatives detailed
 
 *A core priority is to modernize the game's control scheme to match user expectations for an RTS game. The ultimate goal is to abstract the input layer to allow for comprehensive customization.*
 
--   **Implement a Full Key-Remapping System:** Allow players to customize all gameplay hotkeys.
-    -   *This can be implemented incrementally.* A first version could be configurable via a text file, providing immediate value while a full UI is developed.
+-   **Implement a Full Key-Remapping System:** Done. The **Custom Hotkeys** module lets players rebind keys and mouse buttons, with Game Default, Modern RTS and Grid layouts. See [Features](User-Guides/Features.md).
 -   **Introduce New Gameplay Hotkeys:** The community has requested several specific hotkeys to improve game flow:
     -   **Batch Actions:** Use modifier keys (e.g., `Shift` / `Ctrl`) for batch-recruiting units and batch-buying/selling goods at the market.
     -   **Building Selection:** Create hotkeys to select different building categories (e.g., food, industry, military).
