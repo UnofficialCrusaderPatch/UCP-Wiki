@@ -29,12 +29,15 @@ Install or update through the launcher (UCP3 GUI 1.0.17 or newer). New to the la
 
 ### Store 3.0.8
 
-- **A Crusader's Christmas:** an advent calendar of 25 castles on the Extreme trail, with one more door each day in December. Comes in Normal, Story and Hard.
+- **A Crusader's Christmas:** an advent calendar of 25 winter maps on the Extreme trail, with one more door each day in December. Comes in Normal, Story and Hard.
 - **UCP3 Basics**, **UCP3 Basics + Fixes** and **UCP3 Recommended**: ready-made setups to start from.
 - New modules: AIC Tactics, Attack Move, Autosave, Custom Projectiles, Full Minimap, Gatehouse Fixes, Improved Siegeengines, Improved Tunnelers, Map Editor Improvements, Map Weather, Outpost Control, Scenario Settings Fix, Smarter Buildings, Smarter Pathing, Smarter Recruits, Smarter Walls, Smooth Zoom and Themed Buildings.
 - Updated: Custom Skirmish Trails 1.5.1, Map Extensions 1.2.3 and many more.
+- UCP-Recorder is not in the 3.0.8 Store yet.
 
 See [Features](User-Guides/Features.md) for every extension in the Store, and the [Store release](https://github.com/UnofficialCrusaderPatch/UCP3-extensions-store/releases/tag/v3.0.8) for all versions.
+
+For developers: a [Release Checklist](Developer-Zone/Release-Checklist.md) lists every step of a UCP release.
 
 ## September 2026 — UCP 3.0.7 store
 
