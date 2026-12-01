@@ -1,5 +1,44 @@
 # Changelog
 
+## December 2026 — UCP 3.0.8
+
+Install or update through the launcher (UCP3 GUI 1.0.17 or newer). New to the launcher? See the [Configuration Guide](User-Guides/Getting-Started/Configuration-Guide.md).
+
+### Framework 3.0.8
+
+- Run more than one game at once with **Allow Multiple Games** in the launcher's launch options. Each game writes its own log.
+- The game starts faster.
+- If an extension fails to start, only the extensions that need it are skipped. All others still run, and the log names the extension that failed.
+- The main menu shows a short code for the active setup, so players can check they use the same setup.
+- The game asks before it runs with security disabled from the command line.
+- The game language is read from the game files when the game reports English or an unknown language, so Russian games are detected.
+
+[Full framework changelog](https://github.com/UnofficialCrusaderPatch/UnofficialCrusaderPatch3/releases/tag/v3.0.8)
+
+### Launcher 1.0.17
+
+- New installations start with **UCP3 Basics + Fixes** from the Store.
+- Search content by name, description and tags, and filter by tags such as **Mod packs**.
+- Choose one configuration of a family, for example a difficulty. The launcher shows what changes first.
+- When an extension requires a different value for one of your settings, the launcher applies it and shows each change as old → new.
+- Before you deactivate, uninstall or upgrade away a module your saved games depend on, the launcher names it and asks first.
+- Uninstall content from the Store even while it is active. The review lists what goes with it and can remove dependencies nothing else uses.
+- The **Content** tab opens your extensions folder and shows any installed extension in File Explorer.
+
+[Full launcher changelog](https://github.com/UnofficialCrusaderPatch/UCP3-GUI/releases/tag/v1.0.17)
+
+### Store 3.0.8
+
+- **A Crusader's Christmas:** an advent calendar of 25 winter maps on the Extreme trail, with one more door each day in December. Comes in Normal, Story and Hard.
+- **UCP3 Basics**, **UCP3 Basics + Fixes** and **UCP3 Recommended**: ready-made setups to start from.
+- New modules: AIC Tactics, Attack Move, Autosave, Custom Projectiles, Full Minimap, Gatehouse Fixes, Improved Siegeengines, Improved Tunnelers, Map Editor Improvements, Map Weather, Outpost Control, Scenario Settings Fix, Smarter Buildings, Smarter Pathing, Smarter Recruits, Smarter Walls, Smooth Zoom and Themed Buildings.
+- Updated: Custom Skirmish Trails 1.5.1, Map Extensions 1.2.3 and many more.
+- UCP-Recorder is not in the 3.0.8 Store yet.
+
+See [Features](User-Guides/Features.md) for every extension in the Store, and the [Store release](https://github.com/UnofficialCrusaderPatch/UCP3-extensions-store/releases/tag/v3.0.8) for all versions.
+
+For developers: a [Release Checklist](Developer-Zone/Release-Checklist.md) lists every step of a UCP release.
+
 ## September 2026 — UCP 3.0.7 store
 
 - [Interface and Visual Fixes 0.1.5](https://github.com/UnofficialCrusaderPatch/UCP3-extensions-store/pull/50): improve compatibility checks and crash diagnostics, and correct lower tower doors. [Crash-reporting guide](https://github.com/Krarilotus/extension-interface-visual-fixes/blob/140758314f1acc7cfbf93925bc9d5ab8a4408a28/docs/crash-reporting.md).

@@ -1,57 +1,27 @@
 # GUI Tour
 
-This guide provides a walkthrough of the Unofficial Crusader Patch 3 Graphical User Interface (GUI). Understanding the GUI is the first step to customizing your game.
-
-> **TODO:** This is a high-priority article for new users. We need screenshots for each tab with annotations explaining the key functions.
+This page gives a short overview of the tabs of the Unofficial Crusader Patch 3 launcher (the UCP3 GUI). For step-by-step instructions, see the [Configuration Guide](./Getting-Started/Configuration-Guide.md).
 
 ## Overview Tab
 
-This is the main landing page of the GUI. It's where you install, update, or uninstall the UCP framework itself.
-
-> **TODO:**
-> * Add a screenshot of the Overview tab.
-> * Explain the "Game Directory" field and the "Browse" button.
-> * Detail the "Install/Update/Uninstall" button and what it does.
-> * Mention the log viewer for troubleshooting.
+Here you install, update or uninstall the UCP for your game folder, and update the launcher itself. See [Installation](./Getting-Started/Installation.md).
 
 ## Content Tab
 
-This tab is where you manage all your installed extensions (plugins and modules).
-
-> **TODO:**
-> * Add a screenshot of the Content tab.
-> * Explain the "Active Extensions" and "Inactive Extensions" lists.
-> * Describe how to activate/deactivate extensions by dragging and dropping.
-> * Explain the importance of load order (higher extensions override lower ones).
+Here you activate and order the extensions you have installed, then click **Apply** to save your setup for the game. Extensions listed higher can override the settings of extensions listed lower.
 
 ## Store Tab
 
-The Store is where you can browse and download new community-made content.
+Here you search, install and uninstall community content.
 
-> **TODO:**
-> * Add a screenshot of the Store tab.
-> * Explain how to search for and download new extensions.
+## Customisations
+
+Here you change the settings of your active extensions.
 
 ## Launch Tab
 
-This tab provides a convenient way to launch the game with custom settings.
+Here you start Crusader or Crusader Extreme. **View launch options** shows extra options, such as **Allow Multiple Games**.
 
-> **TODO:**
-> * Add a screenshot of the Launch tab.
-> * Explain the launch button and the command-line arguments field.
+## Troubleshooting
 
-## Configurator Tab
-
-Here you can configure the behavior of the UCP GUI itself.
-
-> **TODO:**
-> * Add a screenshot of the Settings tab.
-> * Explain the available options, such as language settings or update channels.
-
-## Troubleshooting Tab
-
-This tab provides automated checks and solutions for common problems.
-
-> **TODO:**
-> * Add a screenshot of the Troubleshooting tab.
-> * List the checks it performs (e.g., for WebView2, VC++ Redistributable) and explain the "Fix" buttons.
+Here you view the launcher's logs and export crash logs to share when something goes wrong.
