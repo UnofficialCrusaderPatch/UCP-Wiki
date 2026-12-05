@@ -20,7 +20,7 @@ The workflow **Build & Release UCP3 backend** builds two packages: the signed, s
 - [ ] Run the workflow with `pre_release` off and the full release notes as `release_message`. The default message links to a framework wiki changelog page that does not exist, so don't keep it.
 - [ ] Open the new release and check that it is marked **Latest** and has four files: `UCP3-<version>-<commit>.zip` (Release), `...-Developer.zip`, `...-nupkg.zip` (the package C++ modules build against) and `latest.json`.
 - [ ] Check the update feed. The launcher learns about new framework versions from gist `6a7c1de585ed6d60d9ce318c1825d9a7` (owned by `ucp3-machine`). Open its raw `latest.json` and confirm it names the new version.
-  - If the workflow's "deploy gist" step failed with *Bad credentials*, the secret `UCP3_MACHINE_GIST_TOKEN` in the framework repo has expired. Ask the token owner to renew it and rerun only that step, or copy the release's `latest.json` into the gist by hand. Until the feed is right, players who update still get the old version.
+  - If the workflow's "deploy gist" step failed with *Bad credentials*, the secret `UCP3_MACHINE_GIST_TOKEN` in the framework repo has expired. Ask the token owner to renew it and rerun only that step. You can also run **Sync framework auto-updater feed** in UCP3-GUI, which copies a framework release's `latest.json` into the gist, or copy it by hand. Until the feed is right, players who update still get the old version.
 
 ## 2. Launcher (UCP3-GUI)
 
