@@ -4,6 +4,8 @@ This is the central documentation hub for the [**Unofficial Crusader Patch (UCP)
 
 ## What is the UCP?
 
+See the [changelog](Changelog.md) for recent additions.
+
 The Unofficial Crusader Patch is a modification framework for Stronghold Crusader. It serves multiple purposes:
 * **Fixes** long-standing bugs and improves game stability.
 * **Extends** the game with new features and quality-of-life improvements.
@@ -42,7 +44,7 @@ Want to create your own content for Stronghold Crusader?
 
 Want to contribute to the core UCP framework and code new features?
 
-**► [Contributor Tutorial](Developer-Zone/Contributor-Tutorial.md)**
+**► [Contributor Tutorial](Developer-Zone.md)**
     * Your starting point for learning how to create code-altering Modules for the UCP.
 
 **► [Framework Architecture](Modding-with-UCP/Creating-Extensions/Framework-Architecture.md)**
