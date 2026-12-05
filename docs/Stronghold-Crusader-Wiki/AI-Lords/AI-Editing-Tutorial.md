@@ -77,7 +77,7 @@ This file contains metadata about your AI.
 ```
 
 ### `character.json` (Required)
-This is the heart of your AI's personality, replacing the old `.aic` files. It contains all the key-value pairs that define the AI's behavior.
+This is the heart of your AI's personality, replacing the old `.aic` files. Its lowercase `aic` object contains the key-value pairs that define the AI's behavior. AIC Loader can also load separate personality files without replacing a character.
 
 For a full list of parameters and what they do, see these essential resources:
 * [AI Character Parameters (AIC)](AI-Character-Parameters.md)
@@ -107,7 +107,7 @@ For a full list of parameters and what they do, see these essential resources:
 * **`lord`** sets the lord's type (`Europ` or `Arab`) and the strength dots shown in the lord selection. To use it, set `"lord": true` under `switched` in `meta.json`.
 * **`startTroops`** sets the troops the lord starts with, per game mode (`normal`, `crusader`, `deathmatch`). To use it, set `"startTroops": true` under `switched` in `meta.json`.
 
-**Values from modules:** some modules add their own `aic` fields, for example AIC Tactics, Running Units or AI: Ox Tethers. A field only works while its module is active, so add that module to your plugin's dependencies too. Starting tunnelers (`Tunneler` in `startTroops`) need `aiSwapper` 1.5.0 or newer. The [parameter reference](AI-Character-Parameters.md) lists which module adds which field.
+**Values from modules:** some modules add their own `aic` fields, for example AIC Tactics, Running Units, AI: Ox Tethers or AI: AIV Troop Behaviour. A field only works while its module is active, so add that module to your plugin's dependencies too. Some modules also have a setting that must allow per-AI values. Starting tunnelers (`Tunneler` in `startTroops`) need `aiSwapper` 1.5.0 or newer. The [parameter reference](AI-Character-Parameters.md) lists which module adds which field.
 
 ### Portraits (Optional)
 * `portrait.png`: The main portrait of the lord shown in the lobby.
