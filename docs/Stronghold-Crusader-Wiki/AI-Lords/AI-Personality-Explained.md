@@ -6,8 +6,6 @@ Every value named here is listed in [AI Character Parameters (AIC)](AI-Character
 
 ## Unit Recruitment Logic
 
-**Sortie units come first.** If the AI needs to respond to an attack on its economy, it recruits its `SortieUnitRanged` and `SortieUnitMelee` before anything else. This order is not confirmed yet.
-
 ### Recruitment States and Probabilities
 
 After its initial castle is built and basic defenses are up, the AI enters a recruitment cycle based on its perceived power state (Weak, Default, or Strong). In each cycle, it uses the `RecruitProb` values to decide whether to recruit a **Defensive**, **Raid**, or **Attack** unit.
@@ -17,6 +15,8 @@ After its initial castle is built and basic defenses are up, the AI enters a rec
 * `RecruitProbAttack...`
 
 These three probabilities for a given state (e.g., `Default`) must add up to 100. The AI "rolls a die" to pick a category, then attempts to recruit a unit from the corresponding list (`DefUnit1-8`, `RaidUnit1-8`, etc.). It tries to recruit from the top of the list down, skipping any unit it cannot afford.
+
+The probabilities never stop attacks: once the other roles are full, further recruits go to the attack army.
 
 With the **AIC Tactics** module, a personality can add a fourth category, sorties, and change the shares by situation. See the AIC Tactics section of [AI Character Parameters](AI-Character-Parameters.md).
 

@@ -43,8 +43,7 @@ Some modules add their own `aic` fields. A module field only works while that mo
 
 * **Popularity** runs from 0 to 10000. 10000 is 100 popularity.
 * **Tax levels** run from 0 to 11. 0 is the largest bribe, 11 the highest tax.
-* **AI weeks:** the AI plans in a rhythm of days, weeks and months. Some delays count AI weeks. How long an AI week lasts in real time is not confirmed yet.
-* **"Effect not confirmed yet"** means the game reads the value, but what it does with it has not been checked. The description then says only what the name tells.
+* **AI weeks:** the AI plans in a rhythm of days, weeks and months. Some delays count AI weeks.
 
 ### Value names
 
@@ -90,8 +89,8 @@ These are the 169 values of the original game. Default for all of them: the repl
 | `MaxQuarries` | Number | Vanilla | Most quarries the AI builds. |
 | `MaxIronmines` | Number | Vanilla | Most iron mines the AI builds. |
 | `MaxPitchrigs` | Number | Vanilla | Most pitch rigs the AI builds. |
-| `BuildInterval` | Number | Vanilla | Waiting time between the AI's building steps. Lower is faster. Unit not confirmed yet. |
-| `ResourceRebuildDelay` | Number | Vanilla | Waiting time before the AI rebuilds a lost resource building. Unit not confirmed yet. |
+| `BuildInterval` | Number | Vanilla | Waiting time between the AI's building steps. Lower is faster. |
+| `ResourceRebuildDelay` | Number | Vanilla | Waiting time before the AI rebuilds a lost resource building. |
 
 ### Stock, buying and selling
 
@@ -107,10 +106,10 @@ These are the 169 values of the original game. Default for all of them: the repl
 | `SellResource01`–`SellResource15` | Good name | Vanilla | Goods the AI sells completely as soon as it has them. |
 | `MinimumApples`, `MinimumCheese`, `MinimumBread`, `MinimumWheat`, `MinimumHop` | -1 or more; 0 = never buy | Vanilla | When the AI has less of that good than this value, it plans to buy `TradeAmountFood` of it. |
 | `TradeAmountFood` | Number | Vanilla | Amount of food, wheat or hops the AI buys at once. |
-| `TradeAmountEquipment` | Number | Vanilla | Amount of a weapon or armour type the AI buys at once. Effect not confirmed yet. |
-| `BlacksmithSetting` | `Maces`, `Swords`, `Both` | Vanilla | What the AI's blacksmiths make. Effect not confirmed yet. |
-| `FletcherSetting` | `Bows`, `Crossbows`, `Both` | Vanilla | What the AI's fletchers make. Effect not confirmed yet. |
-| `PoleturnerSetting` | `Spears`, `Pikes`, `Both` | Vanilla | What the AI's poleturners make. Effect not confirmed yet. |
+| `TradeAmountEquipment` | Number | Vanilla | Amount of a weapon or armour type the AI buys at once. |
+| `BlacksmithSetting` | `Maces`, `Swords`, `Both` | Vanilla | What the AI's blacksmiths make. |
+| `FletcherSetting` | `Bows`, `Crossbows`, `Both` | Vanilla | What the AI's fletchers make. |
+| `PoleturnerSetting` | `Spears`, `Pikes`, `Both` | Vanilla | What the AI's poleturners make. |
 
 ### Allies and trade
 
@@ -121,39 +120,41 @@ These are the 169 values of the original game. Default for all of them: the repl
 
 ### Recruitment
 
+The recruitment shares never stop attacks: once the other roles are full, further recruits go to the attack army.
+
 | Field | Values | Default | What it does |
 | :--- | :--- | :--- | :--- |
 | `RecruitGoldThreshold` | Number | Vanilla | Each month, the AI only allows spending on its armies when it has more gold than this. Raids are the exception. |
-| `RecruitProbDefDefault`, `RecruitProbRaidDefault`, `RecruitProbAttackDefault` | 0–100 each; the three must add up to 100 | Vanilla | Chance to recruit a defender, a raider or an attacker in the normal state. Effect not confirmed yet. |
-| `RecruitProbDefWeak`, `RecruitProbRaidWeak`, `RecruitProbAttackWeak` | Same | Vanilla | Same, when the AI counts itself weak. Effect not confirmed yet. |
-| `RecruitProbDefStrong`, `RecruitProbRaidStrong`, `RecruitProbAttackStrong` | Same | Vanilla | Same, when the AI counts itself strong. Effect not confirmed yet. |
-| `RecruitInterval`, `RecruitIntervalWeak`, `RecruitIntervalStrong` | 0 or more | Vanilla | Waiting time between recruitments in the normal, weak and strong state. Lower is faster. Effect not confirmed yet. |
+| `RecruitProbDefDefault`, `RecruitProbRaidDefault`, `RecruitProbAttackDefault` | 0–100 each; the three must add up to 100 | Vanilla | Chance to recruit a defender, a raider or an attacker in the normal state. |
+| `RecruitProbDefWeak`, `RecruitProbRaidWeak`, `RecruitProbAttackWeak` | Same | Vanilla | Same, when the AI counts itself weak. |
+| `RecruitProbDefStrong`, `RecruitProbRaidStrong`, `RecruitProbAttackStrong` | Same | Vanilla | Same, when the AI counts itself strong. |
+| `RecruitInterval`, `RecruitIntervalWeak`, `RecruitIntervalStrong` | 0 or more | Vanilla | Waiting time between recruitments in the normal, weak and strong state. Lower is faster. |
 
 ### Defence
 
 | Field | Values | Default | What it does |
 | :--- | :--- | :--- | :--- |
-| `DefTotal` | 0 or more | Vanilla | Number of defenders the AI wants. Effect not confirmed yet. |
-| `DefWalls` | 0 or more | Vanilla | Number of defenders that stand on the castle's defence positions. Effect not confirmed yet. |
-| `DefUnit1`–`DefUnit8` | Unit name | Vanilla | Defender types the AI recruits. Effect not confirmed yet. |
+| `DefTotal` | 0 or more | Vanilla | Number of defenders the AI wants. |
+| `DefWalls` | 0 or more | Vanilla | Number of defenders that stand on the castle's defence positions. |
+| `DefUnit1`–`DefUnit8` | Unit name | Vanilla | Defender types the AI recruits. |
 | `DefWallPatrolGroups` | 0 or more | Vanilla | Number of groups that patrol between the castle's defence positions. |
-| `DefWallPatrolRallyTime` | 0 or more | Vanilla | Waiting time before a wall patrol moves on to its next position. Unit not confirmed yet. |
+| `DefWallPatrolRallyTime` | 0 or more | Vanilla | Waiting time before a wall patrol moves on to its next position. |
 | `OuterPatrolGroupsCount` | 0 or more | Vanilla | Number of defender groups that guard the economy outside the walls. |
 | `OuterPatrolGroupsMove` | `true` or `false` | Vanilla | `true`: these groups walk between the AI's buildings. `false`: they stay where they are. |
 | `OuterPatrolRallyDelay` | 0 or more | Vanilla | Waiting time before the outer patrols move on. |
-| `DefDiggingUnit` | Digging unit name | Vanilla | Unit the AI uses to dig its own moat. Effect not confirmed yet. |
+| `DefDiggingUnit` | Digging unit name | Vanilla | Unit the AI uses to dig its own moat. |
 | `DefDiggingUnitMax` | 0 or more; 0 = no moat diggers | Vanilla | Most moat diggers. Archers and crossbowmen never dig. |
-| `DefSiegeEngineGoldThreshold` | Number | Vanilla | Gold the AI needs before it builds the siege engines placed in its castle. Effect not confirmed yet. |
-| `DefSiegeEngineBuildDelay` | Number | Vanilla | Waiting time before the AI builds or rebuilds its castle siege engines. Effect not confirmed yet. |
+| `DefSiegeEngineGoldThreshold` | Number | Vanilla | Gold the AI needs before it builds the siege engines placed in its castle. |
+| `DefSiegeEngineBuildDelay` | Number | Vanilla | Waiting time before the AI builds or rebuilds its castle siege engines. |
 
 ### Sorties
 
 | Field | Values | Default | What it does |
 | :--- | :--- | :--- | :--- |
-| `SortieUnitRanged` | Ranged unit name | Vanilla | Ranged unit sent out to protect the AI's buildings and workers. Effect not confirmed yet. |
-| `SortieUnitRangedMin` | 0 or more | Vanilla | Number of ranged sortie units. Effect not confirmed yet. |
-| `SortieUnitMelee` | Melee unit name | Vanilla | Melee unit sent out against enemies that attack the AI's buildings. Effect not confirmed yet. |
-| `SortieUnitMeleeMin` | 0 or more | Vanilla | Number of melee sortie units. Effect not confirmed yet. |
+| `SortieUnitRanged` | Ranged unit name | Vanilla | Ranged unit sent out to protect the AI's buildings and workers. |
+| `SortieUnitRangedMin` | 0 or more | Vanilla | Number of ranged sortie units. |
+| `SortieUnitMelee` | Melee unit name | Vanilla | Melee unit sent out against enemies that attack the AI's buildings. |
+| `SortieUnitMeleeMin` | 0 or more | Vanilla | Number of melee sortie units. |
 
 ### Raids and harassing siege engines
 
@@ -161,10 +162,10 @@ These are the 169 values of the original game. Default for all of them: the repl
 | :--- | :--- | :--- | :--- |
 | `RaidUnitsBase` | 0 or more | Vanilla | Base size of a raid. On the Extreme trail the size is multiplied by 4/3. |
 | `RaidUnitsRandom` | 0 or more | Vanilla | Random extra raiders, from 0 up to this value. None below 1000 gold, twice as many from 5000 gold. Against a target with less than 500 gold, the raid is instead up to half of `RaidUnitsBase` smaller. |
-| `RaidUnit1`–`RaidUnit8` | Unit name | Vanilla | Raider types the AI recruits. Effect not confirmed yet. |
-| `RaidRetargetDelay` (or `Unknown124`) | 0 or more | Vanilla | Waiting time before raiders get a new target. Effect not confirmed yet. |
-| `HarassingSiegeEngine1`–`HarassingSiegeEngine8` | `None`, `Catapult`, `FireBallista` | Vanilla | Siege engines the AI sends to harass enemy buildings. Effect not confirmed yet. |
-| `HarassingSiegeEnginesMax` | 0 or more | Vanilla | Most harassing siege engines at once. Effect not confirmed yet. |
+| `RaidUnit1`–`RaidUnit8` | Unit name | Vanilla | Raider types the AI recruits. |
+| `RaidRetargetDelay` (or `Unknown124`) | 0 or more | Vanilla | Waiting time before raiders get a new target. |
+| `HarassingSiegeEngine1`–`HarassingSiegeEngine8` | `None`, `Catapult`, `FireBallista` | Vanilla | Siege engines the AI sends to harass enemy buildings. |
+| `HarassingSiegeEnginesMax` | 0 or more | Vanilla | Most harassing siege engines at once. |
 
 ### Attacks
 
@@ -177,9 +178,9 @@ These are the 169 values of the original game. Default for all of them: the repl
 | `AttAssaultDelay` (or `Unknown130`) | 0 or more | Vanilla | After the siege camp is set up, the army waits this many AI weeks before the assault. Without siege engines it attacks at once. |
 | `AttUnitPatrolRecommandDelay` | 0 or more | Vanilla | When the target lord dies during an attack, the army waits this many AI weeks before it goes home. |
 | `Unknown132` | 0 or more (percent) | Vanilla | Chance that the AI coordinates an attack with its allies. Each attack adds 4, up to 90. The lower half of the chance gives the closest coordination. |
-| `AttForceSupportAllyThreshold` | 0 or more | Vanilla | Army size above which the AI helps its allies. Effect not confirmed yet. |
-| `Unknown129` | Number | Vanilla | Used when the game checks how many attack groups have stopped moving. Effect not confirmed yet. |
-| `SiegeEngine1`–`SiegeEngine8` | Siege engine name | Vanilla | Siege engines the AI builds for an attack. Effect not confirmed yet. |
+| `AttForceSupportAllyThreshold` | 0 or more | Vanilla | Army size above which the AI helps its allies. |
+| `Unknown129` | Number | Vanilla | Used when the game checks how many attack groups have stopped moving. |
+| `SiegeEngine1`–`SiegeEngine8` | Siege engine name | Vanilla | Siege engines the AI builds for an attack. |
 | `CowThrowInterval` | -1 or more | Vanilla | Catapults throw a diseased cow after this many stones. 0: never. -1: only cows. The map setting that forbids cow throwing switches it off. |
 
 ### Attack army roles
@@ -198,25 +199,26 @@ Each time the AI recruits for its attack army, it picks at random one role that 
 | `AttMaxTunnelers` | 0 or more | Vanilla | Most tunnelers. |
 | `AttUnitPatrol` | Unit name | Vanilla | Unit that patrols around the enemy castle during the attack. |
 | `AttUnitPatrolMax` | 0 or more | Vanilla | Most patrol units. |
-| `AttUnitPatrolGroupsCount` | 0 or more | Vanilla | Number of patrol groups. The game sends only the first group out; AIC Tactics `AICTactics_PatrolOrders` can send all of them. |
+| `AttUnitPatrolGroupsCount` | 0–2 | Vanilla | Number of patrol groups. The game sends only the first group out; AIC Tactics' `AICTactics_PatrolMode` can send all of them. |
 | `AttUnitBackup` | Unit name | Vanilla | Backup unit that stays behind the assault. |
 | `AttUnitBackupMax` | 0 or more | Vanilla | Most backup units. |
-| `AttUnitBackupGroupsCount` | 0 or more | Vanilla | Number of backup groups. |
+| `AttUnitBackupGroupsCount` | 0–3 | Vanilla | Number of backup groups. |
 | `AttUnitEngage` | Unit name | Vanilla | Unit that goes after enemy troops. |
 | `AttUnitEngageMax` | 0 or more | Vanilla | Most engage units. |
 | `AttUnitSiegeDef` | Unit name | Vanilla | Unit that guards the siege engines. |
 | `AttUnitSiegeDefMax` | 0 or more | Vanilla | Most siege guards. |
-| `AttUnitSiegeDefGroupsCount` | 0 or more | Vanilla | Number of siege guard groups. |
+| `AttUnitSiegeDefGroupsCount` | 0–2 | Vanilla | Number of siege guard groups. |
 | `AttUnitMain1`–`AttUnitMain4` | Unit name | Vanilla | Main army units, recruited in turn from 1 to 4 and back to 1. An empty slot starts again at 1. |
 | `AttMaxDefault` | 0 or more | Vanilla | Main army units the AI may recruit while the other roles are still filling. **0:** the AI first fills every other role, then keeps recruiting `AttUnitMain1`–`AttUnitMain4` without a limit, so its army keeps growing late in the game. |
-| `AttMainGroupsCount` | 0 or more | Vanilla | Number of groups the main army splits into. |
+| `AttMainGroupsCount` | 0–8 | Vanilla | Number of groups the main army splits into. |
+
+The game has 2 patrol, 3 backup, 2 siege guard and 8 main army groups. AIC Loader lowers a larger group count to that number and logs a warning that names the AI.
 
 ### Other game values
 
 | Field | Values | Default | What it does |
 | :--- | :--- | :--- | :--- |
-| `WallDecoration` (or `Unknown000`) | Number | Vanilla | Effect not confirmed yet. |
-| `Unknown001`–`Unknown005`, `Unknown011`, `Unknown072`, `Unknown073`, `Unknown142` | Number | Vanilla | No known effect. |
+| `WallDecoration` (or `Unknown000`), `Unknown001`–`Unknown005`, `Unknown011`, `Unknown072`, `Unknown073`, `Unknown142` | Number | Vanilla | Leave these at their default. |
 
 ---
 
@@ -435,7 +437,7 @@ These sections sit next to `aic` in `character.json`. Details: [AI Swapper](http
 | Field | Values | Default | What it does |
 | :--- | :--- | :--- | :--- |
 | `lord.Type` | `Europ`, `Arab` | Vanilla | European or Arabian lord. |
-| `lord.StrengthMultiplier` | 0 or more (1.0 = 100 %) | Vanilla | Strength of the lord. Effect not confirmed yet. |
+| `lord.StrengthMultiplier` | 0 or more (1.0 = 100 %) | Vanilla | Strength of the lord. |
 | `lord.DotColour` | `None`, `Blue`, `Yellow` | Vanilla | Colour of the strength dots in the lord selection. |
 | `lord.DotCount` | 0–5 | Vanilla | Number of strength dots. |
 | `startTroops.<mode>.<Unit>` | Number | The game's starting troops | Troops at the keep when a match starts. `<mode>` is `normal`, `crusader` or `deathmatch`. A mode you set replaces that mode's starting troops. Units: EuropArcher, Crossbowman, Spearman, Pikeman, Maceman, Swordsman, Knight, Engineer, Monk, ArabArcher, Slave, Slinger, Assassin, HorseArcher, ArabSwordsman, FireThrower, FireBallista. (`Unknown` is still read from old files but does nothing.) |
