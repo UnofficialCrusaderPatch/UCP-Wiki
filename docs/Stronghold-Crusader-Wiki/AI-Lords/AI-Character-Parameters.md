@@ -43,7 +43,7 @@ Some modules add their own `aic` fields. A module field only works while that mo
 
 * **Popularity** runs from 0 to 10000. 10000 is 100 popularity.
 * **Tax levels** run from 0 to 11. 0 is the largest bribe, 11 the highest tax.
-* **AI weeks:** the AI plans in a rhythm of days, weeks and months. Some delays count AI weeks.
+* **AI days and AI weeks:** the AI plans in a rhythm of days, weeks and months. Some delays count AI days, others AI weeks.
 
 ### Value names
 
@@ -52,7 +52,7 @@ Some modules add their own `aic` fields. A module field only works while that mo
 | Units | `None`, `Tunneler`, `EuropArcher`, `Crossbowman`, `Spearman`, `Pikeman`, `Maceman`, `Swordsman`, `Knight`, `Ladderman`, `Engineer`, `Monk`, `ArabArcher`, `Slave`, `Slinger`, `Assassin`, `HorseArcher`, `ArabSwordsman`, `FireThrower` |
 | Digging units | `None`, `EuropArcher`, `Spearman`, `Pikeman`, `Maceman`, `Engineer`, `Slave` |
 | Ranged units | `None`, `EuropArcher`, `Crossbowman`, `ArabArcher`, `Slinger`, `HorseArcher`, `FireThrower` |
-| Melee units | `None`, `Tunneler`, `Spearman`, `Pikeman`, `Maceman`, `Swordsman`, `Knight`, `Monk`, `Slave`, `Assassin`, `ArabSwordsman` |
+| Melee units | `None`, `Spearman`, `Pikeman`, `Maceman`, `Swordsman`, `Knight`, `Slave`, `Assassin`, `ArabSwordsman` |
 | Goods | `None`, `Wood`, `Hop`, `Stone`, `Iron`, `Pitch`, `Wheat`, `Bread`, `Cheese`, `Meat`, `Apples`, `Beer`, `Flour`, `Bows`, `Crossbows`, `Spears`, `Pikes`, `Maces`, `Swords`, `LeatherArmors`, `IronArmors` |
 | Siege engines | `None`, `Catapult`, `Trebuchet`, `Mangonel`, `Tent`, `SiegeTower`, `BatteringRam`, `Shield`, `TowerBallista`, `FireBallista` |
 | Farms | `None`, `WheatFarm`, `HopFarm`, `AppleFarm`, `DairyFarm` |
@@ -89,8 +89,8 @@ These are the 169 values of the original game. Default for all of them: the repl
 | `MaxQuarries` | Number | Vanilla | Most quarries the AI builds. |
 | `MaxIronmines` | Number | Vanilla | Most iron mines the AI builds. |
 | `MaxPitchrigs` | Number | Vanilla | Most pitch rigs the AI builds. |
-| `BuildInterval` | Number | Vanilla | Waiting time between the AI's building steps. Lower is faster. |
-| `ResourceRebuildDelay` | Number | Vanilla | Waiting time before the AI rebuilds a lost resource building. |
+| `BuildInterval` | Number | Vanilla | AI days between the AI's building steps while it has 5000 gold or less. With more gold it builds every AI day. Lower is faster. |
+| `ResourceRebuildDelay` | Number | Vanilla | After enemy troops destroy one of its buildings, the AI stops placing new buildings for this many AI days. |
 
 ### Stock, buying and selling
 
@@ -128,7 +128,7 @@ The recruitment shares never stop attacks: once the other roles are full, furthe
 | `RecruitProbDefDefault`, `RecruitProbRaidDefault`, `RecruitProbAttackDefault` | 0–100 each; the three must add up to 100 | Vanilla | Chance to recruit a defender, a raider or an attacker in the normal state. |
 | `RecruitProbDefWeak`, `RecruitProbRaidWeak`, `RecruitProbAttackWeak` | Same | Vanilla | Same, when the AI counts itself weak. |
 | `RecruitProbDefStrong`, `RecruitProbRaidStrong`, `RecruitProbAttackStrong` | Same | Vanilla | Same, when the AI counts itself strong. |
-| `RecruitInterval`, `RecruitIntervalWeak`, `RecruitIntervalStrong` | 0 or more | Vanilla | Waiting time between recruitments in the normal, weak and strong state. Lower is faster. |
+| `RecruitInterval`, `RecruitIntervalWeak`, `RecruitIntervalStrong` | 0 or more | Vanilla | AI days between recruitments in the normal, weak and strong state. Lower is faster. At 0 it recruits one more unit each time. |
 
 ### Defence
 
@@ -136,25 +136,27 @@ The recruitment shares never stop attacks: once the other roles are full, furthe
 | :--- | :--- | :--- | :--- |
 | `DefTotal` | 0 or more | Vanilla | Number of defenders the AI wants. |
 | `DefWalls` | 0 or more | Vanilla | Number of defenders that stand on the castle's defence positions. |
-| `DefUnit1`–`DefUnit8` | Unit name | Vanilla | Defender types the AI recruits. |
+| `DefUnit1`–`DefUnit8` | Unit name | Vanilla | Defender types the AI recruits, in turn from 1 to 8 and back to 1. An empty slot starts again at 1. |
 | `DefWallPatrolGroups` | 0 or more | Vanilla | Number of groups that patrol between the castle's defence positions. |
-| `DefWallPatrolRallyTime` | 0 or more | Vanilla | Waiting time before a wall patrol moves on to its next position. |
+| `DefWallPatrolRallyTime` | 0 or more | Vanilla | AI weeks before a wall patrol moves on to its next position. |
 | `OuterPatrolGroupsCount` | 0 or more | Vanilla | Number of defender groups that guard the economy outside the walls. |
 | `OuterPatrolGroupsMove` | `true` or `false` | Vanilla | `true`: these groups walk between the AI's buildings. `false`: they stay where they are. |
-| `OuterPatrolRallyDelay` | 0 or more | Vanilla | Waiting time before the outer patrols move on. |
+| `OuterPatrolRallyDelay` | 0 or more | Vanilla | AI weeks before the outer patrols move on. |
 | `DefDiggingUnit` | Digging unit name | Vanilla | Unit the AI uses to dig its own moat. |
-| `DefDiggingUnitMax` | 0 or more; 0 = no moat diggers | Vanilla | Most moat diggers. Archers and crossbowmen never dig. |
-| `DefSiegeEngineGoldThreshold` | Number | Vanilla | Gold the AI needs before it builds the siege engines placed in its castle. |
-| `DefSiegeEngineBuildDelay` | Number | Vanilla | Waiting time before the AI builds or rebuilds its castle siege engines. |
+| `DefDiggingUnitMax` | 0 or more; 0 = no moat diggers | Vanilla | Most moat diggers. Troops without a role, such as starting troops, can also be sent to dig, except archers and crossbowmen. |
+| `DefSiegeEngineGoldThreshold` | Number | Vanilla | Added to the AI's gold when it checks whether it can pay for a siege engine in its castle or an engineer for it. A positive value lets it build with less gold than the cost. A negative value makes it keep that much gold on top of the cost. |
+| `DefSiegeEngineBuildDelay` | Number | Vanilla | AI days the AI waits, with enough gold, before it builds a siege engine on an empty place in its castle. |
 
 ### Sorties
 
+Sortie units are groups that leave the castle to fight. Each AI day, the AI tops up its sortie units before any other recruitment. This does not wait for `RecruitInterval`, but it needs the same gold as other recruitment (`RecruitGoldThreshold`). Engineers, laddermen and tunnelers are never recruited as sortie units.
+
 | Field | Values | Default | What it does |
 | :--- | :--- | :--- | :--- |
-| `SortieUnitRanged` | Ranged unit name | Vanilla | Ranged unit sent out to protect the AI's buildings and workers. |
-| `SortieUnitRangedMin` | 0 or more | Vanilla | Number of ranged sortie units. |
-| `SortieUnitMelee` | Melee unit name | Vanilla | Melee unit sent out against enemies that attack the AI's buildings. |
-| `SortieUnitMeleeMin` | 0 or more | Vanilla | Number of melee sortie units. |
+| `SortieUnitRanged` | Ranged unit name | Vanilla | Ranged sortie unit. |
+| `SortieUnitRangedMin` | 0 or more | Vanilla | The AI recruits ranged sortie units until it has at least this many. The group goes out only once it has at least this many. |
+| `SortieUnitMelee` | Melee unit name | Vanilla | Melee sortie unit. |
+| `SortieUnitMeleeMin` | 0 or more | Vanilla | Melee sortie units the AI keeps. The group goes out only once it has this many. |
 
 ### Raids and harassing siege engines
 
@@ -162,8 +164,8 @@ The recruitment shares never stop attacks: once the other roles are full, furthe
 | :--- | :--- | :--- | :--- |
 | `RaidUnitsBase` | 0 or more | Vanilla | Base size of a raid. On the Extreme trail the size is multiplied by 4/3. |
 | `RaidUnitsRandom` | 0 or more | Vanilla | Random extra raiders, from 0 up to this value. None below 1000 gold, twice as many from 5000 gold. Against a target with less than 500 gold, the raid is instead up to half of `RaidUnitsBase` smaller. |
-| `RaidUnit1`–`RaidUnit8` | Unit name | Vanilla | Raider types the AI recruits. |
-| `RaidRetargetDelay` (or `Unknown124`) | 0 or more | Vanilla | Waiting time before raiders get a new target. |
+| `RaidUnit1`–`RaidUnit8` | Unit name | Vanilla | Raider types the AI recruits, in turn from 1 to 8 and back to 1. An empty slot starts again at 1. |
+| `RaidRetargetDelay` (or `Unknown124`) | 0 or more | Vanilla | AI days before raiders get a new target. |
 | `HarassingSiegeEngine1`–`HarassingSiegeEngine8` | `None`, `Catapult`, `FireBallista` | Vanilla | Siege engines the AI sends to harass enemy buildings. |
 | `HarassingSiegeEnginesMax` | 0 or more | Vanilla | Most harassing siege engines at once. |
 
@@ -177,9 +179,9 @@ The recruitment shares never stop attacks: once the other roles are full, furthe
 | `AttForceRallyPercentage` | 0 or more (percent) | Vanilla | The attack starts once this share of the army's groups has stopped at the rally point. |
 | `AttAssaultDelay` (or `Unknown130`) | 0 or more | Vanilla | After the siege camp is set up, the army waits this many AI weeks before the assault. Without siege engines it attacks at once. |
 | `AttUnitPatrolRecommandDelay` | 0 or more | Vanilla | When the target lord dies during an attack, the army waits this many AI weeks before it goes home. |
-| `Unknown132` | 0 or more (percent) | Vanilla | Chance that the AI coordinates an attack with its allies. Each attack adds 4, up to 90. The lower half of the chance gives the closest coordination. |
-| `AttForceSupportAllyThreshold` | 0 or more | Vanilla | Army size above which the AI helps its allies. |
-| `Unknown129` | Number | Vanilla | Used when the game checks how many attack groups have stopped moving. |
+| `Unknown132` | Number (percent) | Vanilla | Chance that the AI coordinates an attack with its allies. Each attack adds 4, up to 90. The lower half of the chance gives the closest coordination. |
+| `AttForceSupportAllyThreshold` | 0 or more | Vanilla | The AI agrees to help an ally, or to attack when an ally asks, only while its attack army has at least this many troops. Engineers do not count when an ally asks for an attack. |
+| `Unknown129` | 0–100 (percent) | Vanilla | When an attack ends, the AI counts its army as back home once this share of the army's groups has stopped moving, or after 20 AI weeks. |
 | `SiegeEngine1`–`SiegeEngine8` | Siege engine name | Vanilla | Siege engines the AI builds for an attack. |
 | `CowThrowInterval` | -1 or more | Vanilla | Catapults throw a diseased cow after this many stones. 0: never. -1: only cows. The map setting that forbids cow throwing switches it off. |
 
@@ -218,7 +220,8 @@ The game has 2 patrol, 3 backup, 2 siege guard and 8 main army groups. AIC Loade
 
 | Field | Values | Default | What it does |
 | :--- | :--- | :--- | :--- |
-| `WallDecoration` (or `Unknown000`), `Unknown001`–`Unknown005`, `Unknown011`, `Unknown072`, `Unknown073`, `Unknown142` | Number | Vanilla | Leave these at their default. |
+| `WallDecoration` (or `Unknown000`) | Number | Vanilla | Kind of flag the AI places on the flag positions of its castle. The original lords use 10, 12 or 13. |
+| `Unknown001`–`Unknown005`, `Unknown011`, `Unknown072`, `Unknown073`, `Unknown142` | Number | Vanilla | Leave these at their default. |
 
 ---
 
@@ -288,7 +291,7 @@ With `RaidTargetPolicy: Native`, the other raid fields only accept their default
 
 | Field | Values | Default | What it does |
 | :--- | :--- | :--- | :--- |
-| `SafeSiegePlacement` | `true` or `false` | `false` | Keeps the AI's own units out of the way where it builds siege engines. The next three fields switch it on and can't be combined with `false`. |
+| `SafeSiegePlacement` | `true` or `false` | `false` | Keeps the AI's own units out of the way where it builds siege engines. `ActualSiegeResourcePayment`, `CoordinatedSiegeHarassment` and `LargerSiegeForces` switch it on and can't be combined with `false`. |
 | `ActualSiegeResourcePayment` | `true` or `false` | `false` | The AI must have and pay the materials and gold a siege engine costs, also for the engines in its own castle. |
 | `CoordinatedSiegeHarassment` | `true` or `false` | `false` | Harassing catapults and fire ballistas gather on one side of the target castle and move out together. |
 | `SiegeHarassMinEngines` | 0–20 | 3 | How many harassing engines should be ready before they leave together. 0 or 1 lets single engines go. |
@@ -392,7 +395,7 @@ The module checks only that each value is a number, not that it is in these rang
 
 ## Running Units
 
-These fields only work when the module's rule for that unit lets AI personalities choose: **Run by default (allow AI overrides)** or **Use game behaviour by default (allow AI overrides)**. Without a field, that rule applies. Use numbers. Details: [Running Units](https://github.com/gynt/ucp-extension-running-units).
+These fields only work when the unit's switch is on (**Macemen can run**, **Slingers can run**, **Slaves can run** or **Spearmen can run**; all off by default) and the module's rule for that unit lets AI personalities choose: **Run by default (allow AI overrides)** or **Use game behaviour by default (allow AI overrides)**. Without a field, that rule applies. Use numbers. Details: [Running Units](https://github.com/gynt/ucp-extension-running-units).
 
 | Field | Values | Default | What it does |
 | :--- | :--- | :--- | :--- |
@@ -437,7 +440,7 @@ These sections sit next to `aic` in `character.json`. Details: [AI Swapper](http
 | Field | Values | Default | What it does |
 | :--- | :--- | :--- | :--- |
 | `lord.Type` | `Europ`, `Arab` | Vanilla | European or Arabian lord. |
-| `lord.StrengthMultiplier` | 0 or more (1.0 = 100 %) | Vanilla | Strength of the lord. |
+| `lord.StrengthMultiplier` | 0 or more (1.0 = 100 %) | Vanilla | Health of the lord. |
 | `lord.DotColour` | `None`, `Blue`, `Yellow` | Vanilla | Colour of the strength dots in the lord selection. |
 | `lord.DotCount` | 0–5 | Vanilla | Number of strength dots. |
 | `startTroops.<mode>.<Unit>` | Number | The game's starting troops | Troops at the keep when a match starts. `<mode>` is `normal`, `crusader` or `deathmatch`. A mode you set replaces that mode's starting troops. Units: EuropArcher, Crossbowman, Spearman, Pikeman, Maceman, Swordsman, Knight, Engineer, Monk, ArabArcher, Slave, Slinger, Assassin, HorseArcher, ArabSwordsman, FireThrower, FireBallista. (`Unknown` is still read from old files but does nothing.) |
