@@ -8,7 +8,7 @@ This setup aims to preserve the original feel of Stronghold Crusader while fixin
 
 * **UCP3 Basics + Fixes:** The setup every new installation starts with. It uses the UCP2 default settings with their AI files and fixed vanilla castles, and switches on a set of reviewed bug fixes. Each fix can be switched off in Customisations.
 * **UCP3 Basics:** The same without the bug fixes.
-* **UCP3 Recommended:** UCP3 Basics + Fixes plus Conquering Arabia textures, a few lobby improvements and Build Over Workers, which lets you place buildings where your workers stand.
+* **UCP3 Recommended:** UCP3 Basics + Fixes plus Conquering Arabia textures, the lobby options of Interface and Visual Fixes, and Build Over Workers, which lets you place buildings where your workers stand.
 * **Vanilla Retraced Unlocked:** A complete overhaul of the vanilla experience. The Skirmish Trail is upgraded with stronger AI and improved castles, some vanilla maps are replaced with better versions, and the AI is stronger overall. It's the way vanilla was meant to be played.
 
 ## For the Challenger: A Fierce AI Experience

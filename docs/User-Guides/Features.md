@@ -27,7 +27,7 @@ You install every extension below from the launcher's **Store** tab. A new insta
 * Loads extensions in the right order and checks their versions and dependencies.
 * If an extension fails to start, the framework logs its name, skips the extensions that need it, and starts all others.
 * Shows a short code for the active setup on the main menu, so players can check they use the same setup.
-* Asks before it runs with security checks switched off.
+* Asks before it runs with security checks switched off from the command line.
 * Supports Stronghold Crusader and Stronghold Crusader Extreme 1.41.
 
 ---
@@ -38,7 +38,7 @@ You install every extension below from the launcher's **Store** tab. A new insta
 | :--- | :--- | :--- |
 | UCP3 Basics | The UCP2 default settings with their AI files and fixed vanilla castles, and the Graphics API Replacer | UCP contributors |
 | UCP3 Basics + Fixes | UCP3 Basics plus the reviewed bug fixes. New installations start with it. | UCP contributors |
-| UCP3 Recommended | UCP3 Basics + Fixes plus Conquering Arabia textures, lobby improvements and Build Over Workers | UCP contributors |
+| UCP3 Recommended | UCP3 Basics + Fixes plus Conquering Arabia textures, the lobby options of Interface and Visual Fixes, and Build Over Workers | UCP contributors |
 | UCP3 Fixes | The reviewed bug fixes on their own | UCP contributors |
 | UCP2-Legacy: Default Settings | The settings of UCP 2.15 | gynt |
 
@@ -54,12 +54,12 @@ Attack Move, Gatehouse Fixes, Improved Siegeengines, Improved Tunnelers, Map Edi
 
 | Module | What it does | Authors |
 | :--- | :--- | :--- |
-| Worker Delivery Fix | Workers deliver to granaries and armouries they can reach when the way to the keep is blocked. | UCP contributors |
+| Worker Delivery Fix | Workers deliver to granaries and armories they can reach when the way to the keep is blocked. | UCP contributors |
 | Gatehouse Capture Fix | Only living troops capture or hold a gatehouse. | UCP contributors |
 | Hunter Targeting Fix | Hunters find nearby deer and move closer when a shot is blocked. | UCP contributors |
 | Fixed Engineers | Cleans up siege crews, protects engineers leaving siege equipment, and keeps catapults and trebuchets still when they target a unit. | UCP contributors |
 | Scenario Settings Fix | Troops, weapons and goods a map forbids stay forbidden in skirmish, multiplayer and Play a Map. | UCP contributors |
-| Map Layer Fixes | Stops the map's path areas from splitting, which cut lords off from their workplaces and made their workers vanish, and fixes an error in the AI's moat selection when there is no moat. | Krarilotus |
+| Map Layer Fixes | Stops parts of the map from being cut off from each other, which left lords unable to reach their workplaces and made their workers vanish, and fixes an error in the AI's moat selection when there is no moat. | Krarilotus |
 | AI: Hop Farm Counting Fix | Hop farms count towards the AI's farm limit. | Daniel Fleger (Samurai) |
 | Interface and Visual Fixes | Fixes missing lobby information and visual glitches in building previews, towers, terrain and scenery. | Krarilotus, Monsterfish |
 | Audio Fixes | Fixes startup, video and positional sound. | Krarilotus |

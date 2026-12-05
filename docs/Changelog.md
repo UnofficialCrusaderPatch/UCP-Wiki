@@ -2,7 +2,7 @@
 
 ## December 2026 — UCP 3.0.8
 
-Install or update through the launcher (UCP3 GUI 1.0.17 or newer). New to the launcher? See the [Configuration Guide](User-Guides/Getting-Started/Configuration-Guide.md).
+Install or update through the launcher (UCP3 GUI 1.0.19). New to the launcher? See the [Configuration Guide](User-Guides/Getting-Started/Configuration-Guide.md).
 
 ### Framework 3.0.8
 
@@ -38,7 +38,8 @@ Install or update through the launcher (UCP3 GUI 1.0.17 or newer). New to the la
 - **Vanilla and Recommended choices:** Attack Move, Gatehouse Fixes, Improved Siegeengines, Improved Tunnelers, Map Editor Improvements, Outpost Control, Smarter Buildings, Smarter Pathing, Smarter Recruits, Smarter Walls and Themed Buildings each come with two plugins. *Vanilla* switches every option off, *Recommended* uses the recommended settings.
 - **Aggressive AI Behaviour** and **Vanilla Interpretation Castles** each have a **Bare** choice, which only adds the files, and an **Applied** choice, which also assigns them to the AI lords.
 - New modules: AIC Tactics, Ally Deliveries, Attack Move, Autosave, Custom Projectiles, Full Minimap, Gatehouse Fixes, Improved Siegeengines, Improved Tunnelers, Map Editor Improvements, Map Layer Fixes, Map Weather, Outpost Control, Scenario Settings Fix, Smarter Buildings, Smarter Pathing, Smarter Recruits, Smarter Walls, Smooth Zoom and Themed Buildings.
-- Updated: AI Swapper 1.5.0, AIC Loader 1.1.11, Custom Skirmish Trails 1.5.5, Map Extensions 1.2.3, UCP2-Legacy 2.15.5, UCP-Recorder 0.52.2 and many more.
+- New helper modules that other extensions use: chat, Map Render, Route Search and Time Provider.
+- Updates include AI Swapper 1.5.0, AIC Loader 1.1.11, AutoClicker 1.0.3, Custom Skirmish Trails 1.5.5, Map Extensions 1.2.3, UCP2-Legacy 2.15.5 and UCP-Recorder 0.52.2.
 
 See [Features](User-Guides/Features.md) for every extension in the Store, and the [Store release](https://github.com/UnofficialCrusaderPatch/UCP3-extensions-store/releases/tag/v3.0.8) for all versions.
 
