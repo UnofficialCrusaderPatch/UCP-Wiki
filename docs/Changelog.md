@@ -15,7 +15,7 @@ Install or update through the launcher (UCP3 GUI 1.0.17 or newer). New to the la
 
 [Full framework changelog](https://github.com/UnofficialCrusaderPatch/UnofficialCrusaderPatch3/releases/tag/v3.0.8)
 
-### Launcher 1.0.17
+### Launcher 1.0.17 to 1.0.19
 
 - New installations start with **UCP3 Basics + Fixes** from the Store.
 - Search content by name, description and tags, and filter by tags such as **Mod packs**.
@@ -24,16 +24,21 @@ Install or update through the launcher (UCP3 GUI 1.0.17 or newer). New to the la
 - Before you deactivate, uninstall or upgrade away a module your saved games depend on, the launcher names it and asks first.
 - Uninstall content from the Store even while it is active. The review lists what goes with it and can remove dependencies nothing else uses.
 - The **Content** tab opens your extensions folder and shows any installed extension in File Explorer.
+- The launcher starts and reloads faster.
+- An installed extension with a newer version in the Store shows **Update available** in the **Content** tab. The update keeps its place in the load order and its settings.
+- After an update, the launcher can remove old versions that your setup no longer uses. It lists them first, and you can keep any version.
+- The launcher updates itself in the folder it runs from.
 
-[Full launcher changelog](https://github.com/UnofficialCrusaderPatch/UCP3-GUI/releases/tag/v1.0.17)
+[Full launcher changelog](https://github.com/UnofficialCrusaderPatch/UCP3-GUI/releases/tag/v1.0.19)
 
 ### Store 3.0.8
 
 - **A Crusader's Christmas:** an advent calendar of 25 winter maps on the Extreme trail, with one more door each day in December. Comes in Normal, Story and Hard.
-- **UCP3 Basics**, **UCP3 Basics + Fixes** and **UCP3 Recommended**: ready-made setups to start from.
-- New modules: AIC Tactics, Attack Move, Autosave, Custom Projectiles, Full Minimap, Gatehouse Fixes, Improved Siegeengines, Improved Tunnelers, Map Editor Improvements, Map Weather, Outpost Control, Scenario Settings Fix, Smarter Buildings, Smarter Pathing, Smarter Recruits, Smarter Walls, Smooth Zoom and Themed Buildings.
-- Updated: Custom Skirmish Trails 1.5.1, Map Extensions 1.2.3 and many more.
-- UCP-Recorder is not in the 3.0.8 Store yet.
+- **UCP3 Basics**, **UCP3 Basics + Fixes** and **UCP3 Recommended**: ready-made setups to start from, shown as one family with three choices.
+- **Vanilla and Recommended choices:** Attack Move, Gatehouse Fixes, Improved Siegeengines, Improved Tunnelers, Map Editor Improvements, Outpost Control, Smarter Buildings, Smarter Pathing, Smarter Recruits, Smarter Walls and Themed Buildings each come with two plugins. *Vanilla* switches every option off, *Recommended* uses the recommended settings.
+- **Aggressive AI Behaviour** and **Vanilla Interpretation Castles** each have a **Bare** choice, which only adds the files, and an **Applied** choice, which also assigns them to the AI lords.
+- New modules: AIC Tactics, Ally Deliveries, Attack Move, Autosave, Custom Projectiles, Full Minimap, Gatehouse Fixes, Improved Siegeengines, Improved Tunnelers, Map Editor Improvements, Map Layer Fixes, Map Weather, Outpost Control, Scenario Settings Fix, Smarter Buildings, Smarter Pathing, Smarter Recruits, Smarter Walls, Smooth Zoom and Themed Buildings.
+- Updated: AI Swapper 1.5.0, AIC Loader 1.1.11, Custom Skirmish Trails 1.5.5, Map Extensions 1.2.3, UCP2-Legacy 2.15.5, UCP-Recorder 0.52.2 and many more.
 
 See [Features](User-Guides/Features.md) for every extension in the Store, and the [Store release](https://github.com/UnofficialCrusaderPatch/UCP3-extensions-store/releases/tag/v3.0.8) for all versions.
 

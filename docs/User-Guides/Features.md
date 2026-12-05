@@ -13,8 +13,8 @@ You install every extension below from the launcher's **Store** tab. A new insta
 ## Launcher
 
 * **Overview:** install, update and remove the UCP for a game folder.
-* **Store:** install and update extensions. When you uninstall something, the launcher also lists the packages that depend on it and can remove dependencies nothing else uses.
-* **Content:** activate extensions and set their order. See what each one needs and what uses it, and open its folder.
+* **Store:** install and update extensions. When you uninstall something, the launcher also lists the packages that depend on it and can remove dependencies nothing else uses. After an update, it can remove old versions your setup no longer uses; you can keep any version.
+* **Content:** activate extensions and set their order. See what each one needs and what uses it, and open its folder. An extension with a newer version in the Store shows **Update available**.
 * **Search and tags:** search names, descriptions and tags in your launcher language, and filter by tags such as **Mod packs** or **Bug fixes**.
 * **Families:** some content comes in several versions, such as difficulties, of which only one can be active. Pick one; the launcher shows what changes first.
 * **Required settings:** when a plugin requires a value, the launcher sets it and shows each change as old → new.
@@ -42,6 +42,10 @@ You install every extension below from the launcher's **Store** tab. A new insta
 | UCP3 Fixes | The reviewed bug fixes on their own | UCP contributors |
 | UCP2-Legacy: Default Settings | The settings of UCP 2.15 | gynt |
 
+UCP3 Basics, UCP3 Basics + Fixes and UCP3 Recommended are one family: only one of them is active at a time.
+
+Attack Move, Gatehouse Fixes, Improved Siegeengines, Improved Tunnelers, Map Editor Improvements, Outpost Control, Smarter Buildings, Smarter Pathing, Smarter Recruits, Smarter Walls and Themed Buildings each come with two plugins in one family: **Vanilla** switches every option of the module off, **Recommended** uses the recommended settings. Every option can still be changed in Customisations.
+
 ---
 
 ## Modules
@@ -55,6 +59,7 @@ You install every extension below from the launcher's **Store** tab. A new insta
 | Hunter Targeting Fix | Hunters find nearby deer and move closer when a shot is blocked. | UCP contributors |
 | Fixed Engineers | Cleans up siege crews, protects engineers leaving siege equipment, and keeps catapults and trebuchets still when they target a unit. | UCP contributors |
 | Scenario Settings Fix | Troops, weapons and goods a map forbids stay forbidden in skirmish, multiplayer and Play a Map. | UCP contributors |
+| Map Layer Fixes | Stops the map's path areas from splitting, which cut lords off from their workplaces and made their workers vanish, and fixes an error in the AI's moat selection when there is no moat. | Krarilotus |
 | AI: Hop Farm Counting Fix | Hop farms count towards the AI's farm limit. | Daniel Fleger (Samurai) |
 | Interface and Visual Fixes | Fixes missing lobby information and visual glitches in building previews, towers, terrain and scenery. | Krarilotus, Monsterfish |
 | Audio Fixes | Fixes startup, video and positional sound. | Krarilotus |
@@ -90,6 +95,7 @@ You install every extension below from the launcher's **Store** tab. A new insta
 | Attack Move | Shift-click to give troops a route they follow in their combat stance. | Monsterfish & Krarilotus |
 | Smarter Recruits | Rally orders and stances for new recruits. | Monsterfish & Krarilotus |
 | Build Over Workers | Place buildings and walls where your workers stand; they step aside. | Monsterfish |
+| Ally Deliveries | Send goods to an ally again every month, quarter or year, up to three goods per ally. | Krarilotus |
 | Auto market (BETA) | Buy and sell goods automatically to keep your stock levels. | gynt & Krarilotus |
 | Autosave | Rotating autosaves in single player. | Monsterfish & Krarilotus |
 | Smooth Zoom | Smooth map zoom with the mouse wheel. | Monsterfish & Krarilotus |
@@ -107,11 +113,12 @@ You install every extension below from the launcher's **Store** tab. A new insta
 | Map Weather | Draws weather over the map. | Krarilotus |
 | Graphics API Replacer | Shows the game through DirectX 11 or OpenGL instead of DirectDraw, with window size options. | TheRedDaemon & Krarilotus |
 
-### Multiplayer
+### Multiplayer and Replays
 
 | Module | What it does | Authors |
 | :--- | :--- | :--- |
 | Steam Multiplayer (beta) | Play multiplayer through Steam. | Gynt |
+| UCP-Recorder | Records skirmishes and multiplayer matches and plays them back from the battle history. | Corax |
 
 ### Shared Modules
 

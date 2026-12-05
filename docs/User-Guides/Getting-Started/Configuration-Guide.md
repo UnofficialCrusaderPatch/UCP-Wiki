@@ -1,6 +1,6 @@
 # Configuration Guide
 
-This guide shows how to find, install, choose and set up content in the UCP launcher (the UCP3 GUI). It describes launcher 1.0.17 with UCP 3.0.8. If you haven't installed the UCP yet, start with the [Installation](Installation.md) guide.
+This guide shows how to find, install, choose and set up content in the UCP launcher (the UCP3 GUI). It describes launcher 1.0.19 with UCP 3.0.8. If you haven't installed the UCP yet, start with the [Installation](Installation.md) guide.
 
 The launcher has four tabs you use most:
 
@@ -22,6 +22,7 @@ The **Store** and **Content** tabs both have a search field and a tag filter.
 * Type in **Search names and descriptions** to search names, descriptions and tags in your launcher language.
 * Open **Tags** to filter by tag. For example, the **Mod packs** tag shows complete setups, and **Bug fixes**, **Maps**, **Textures** or **AI behavior** show what their names say.
 * With several tags selected, **OR** shows content with any of them and **AND** only content with all of them.
+* **Whole words** finds whole words only. Without it, the search also finds parts of words and small typing mistakes.
 * **Exclude modules** hides the technical modules, so you see only plugins. **Clear filters** resets everything.
 
 ## Installing from the Store
@@ -54,6 +55,11 @@ When one of your saved settings differs from a required value, the launcher chan
 * **Loaded settings changed** appears when you load a setup whose saved settings don't match. It shows your **Saved preference** next to the **Game setting**.
 
 A changed setting keeps its new value, even after you remove the extension that required it. **Customisations** always shows the value the game uses.
+
+## Updating Content
+
+* In the **Content** tab, an installed extension with a newer version in the Store shows **Update available**. Click it to install that version with everything it needs. The extension keeps its place in the load order and its settings.
+* After an update, the launcher can remove old versions that your setup no longer uses. It lists them first, and you can keep any version, for example for saved games made with it.
 
 ## Uninstalling from the Store
 
