@@ -43,8 +43,6 @@ Install or update through the launcher (UCP3 GUI 1.0.19). New to the launcher? S
 
 See [Features](User-Guides/Features.md) for every extension in the Store, and the [Store release](https://github.com/UnofficialCrusaderPatch/UCP3-extensions-store/releases/tag/v3.0.8) for all versions.
 
-For developers: a [Release Checklist](Developer-Zone/Release-Checklist.md) lists every step of a UCP release.
-
 ## September 2026 — UCP 3.0.7 store
 
 - [Interface and Visual Fixes 0.1.5](https://github.com/UnofficialCrusaderPatch/UCP3-extensions-store/pull/50): improve compatibility checks and crash diagnostics, and correct lower tower doors. [Crash-reporting guide](https://github.com/Krarilotus/extension-interface-visual-fixes/blob/140758314f1acc7cfbf93925bc9d5ab8a4408a28/docs/crash-reporting.md).
