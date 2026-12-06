@@ -14,9 +14,11 @@ After its initial castle is built and basic defenses are up, the AI enters a rec
 * `RecruitProbRaid...`
 * `RecruitProbAttack...`
 
-These three probabilities for a given state (e.g., `Default`) must add up to 100. The AI "rolls a die" to pick a category, then attempts to recruit a unit from the corresponding list (`DefUnit1-8`, `RaidUnit1-8`, etc.). It takes the next unit from that list in turn, from 1 to 8 and back to 1; an empty slot starts again at 1.
+These three probabilities for a given state (e.g., `Default`) must add up to 100. The AI "rolls a die" to pick a category, then recruits for that category. For defence (`DefUnit1-8`) and raids (`RaidUnit1-8`) it takes the next unit from the list in turn, from 1 to 8 and back to 1; an empty slot starts again at 1. Attack recruits follow the attack army's roles, described below.
 
 The probabilities never stop attacks: once the other roles are full, further recruits go to the attack army.
+
+Sortie units are recruited separately, before this roll; see Sorties in [AI Character Parameters](AI-Character-Parameters.md).
 
 With the **AIC Tactics** module, a personality can add a fourth category, sorties, and change the shares by situation. See the AIC Tactics section of [AI Character Parameters](AI-Character-Parameters.md).
 

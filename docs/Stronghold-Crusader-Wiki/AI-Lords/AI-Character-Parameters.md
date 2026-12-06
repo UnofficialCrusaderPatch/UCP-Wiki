@@ -128,7 +128,7 @@ The recruitment shares never stop attacks: once the other roles are full, furthe
 | `RecruitProbDefDefault`, `RecruitProbRaidDefault`, `RecruitProbAttackDefault` | 0–100 each; the three must add up to 100 | Vanilla | Chance to recruit a defender, a raider or an attacker in the normal state. |
 | `RecruitProbDefWeak`, `RecruitProbRaidWeak`, `RecruitProbAttackWeak` | Same | Vanilla | Same, when the AI counts itself weak. |
 | `RecruitProbDefStrong`, `RecruitProbRaidStrong`, `RecruitProbAttackStrong` | Same | Vanilla | Same, when the AI counts itself strong. |
-| `RecruitInterval`, `RecruitIntervalWeak`, `RecruitIntervalStrong` | 0 or more | Vanilla | AI days between recruitments in the normal, weak and strong state. Lower is faster. At 0 it recruits one more unit each time. |
+| `RecruitInterval`, `RecruitIntervalWeak`, `RecruitIntervalStrong` | 0 or more | Vanilla | AI days between recruitments in the normal, weak and strong state. Lower is faster. At 0 it recruits two units each AI day instead of one. |
 
 ### Defence
 
@@ -154,9 +154,9 @@ Sortie units are groups that leave the castle to fight. Each AI day, the AI tops
 | Field | Values | Default | What it does |
 | :--- | :--- | :--- | :--- |
 | `SortieUnitRanged` | Ranged unit name | Vanilla | Ranged sortie unit. |
-| `SortieUnitRangedMin` | 0 or more | Vanilla | The AI recruits ranged sortie units until it has at least this many. The group goes out only once it has at least this many. |
+| `SortieUnitRangedMin` | 0 or more | Vanilla | The AI recruits ranged sortie units up to at least this many; the group goes out only once it has this many. |
 | `SortieUnitMelee` | Melee unit name | Vanilla | Melee sortie unit. |
-| `SortieUnitMeleeMin` | 0 or more | Vanilla | Melee sortie units the AI keeps. The group goes out only once it has this many. |
+| `SortieUnitMeleeMin` | 0 or more | Vanilla | The AI recruits melee sortie units up to at least this many; the group goes out only once it has this many. |
 
 ### Raids and harassing siege engines
 

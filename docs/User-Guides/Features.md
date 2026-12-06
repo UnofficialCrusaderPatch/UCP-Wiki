@@ -27,7 +27,7 @@ You install every extension below from the launcher's **Store** tab. A new insta
 * Loads extensions in the right order and checks their versions and dependencies.
 * If an extension fails to start, the framework logs its name, skips the extensions that need it, and starts all others.
 * Shows a short code for the active setup on the main menu, so players can check they use the same setup.
-* Asks before it runs with security checks switched off from the command line.
+* Asks before it runs when security checks were switched off from the command line.
 * Supports Stronghold Crusader and Stronghold Crusader Extreme 1.41.
 
 ---
