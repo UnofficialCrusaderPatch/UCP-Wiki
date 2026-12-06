@@ -16,7 +16,7 @@ For a walkthrough of creating a content plugin, see [Creating Extensions](Moddin
   * Folder names must match `<name>-<semver>`, where `name` uses `[A-Za-z0-9-]+` and `version` matches `definition.yml`. Use the unversioned path aliases `ucp/modules/<name>/` and `ucp/plugins/<name>/` in configs (`io.resolveAliasedPath` expands them).
 * **Modules stay neutral; plugins own presets:** Keep modules unopinionated with granular toggles and vanilla defaults in `options.yml`. Put curated presets, balance packs and alternative choices (`family`) in plugins with `config.yml`.
 * **Declare dependencies and reuse owner modules:** List every extension you call or configure under `dependencies` in `definition.yml` — this controls load order. Reuse the framework and existing owner modules (such as `files`, `aicloader`, `ui`, `textResourceModifier`, `gmResourceModifier` and `map-extensions`) instead of duplicating hooks. See the [UCP3 API map](https://github.com/UnofficialCrusaderPatch/ucp-agent-guide/blob/main/docs/where-to-find.md) and [common mistakes](https://github.com/UnofficialCrusaderPatch/ucp-agent-guide/blob/main/docs/mistakes.md).
-* **Patch with AOB scans, never fixed addresses:** Locate game code with AOB patterns (`core.AOBScan`, `core.AOBScanUnique`, `utils.AOBExtract`) that match uniquely in both Stronghold Crusader and Crusader Extreme 1.41, resolved once at startup. If a pattern is missing or ambiguous, log an `ERROR` and leave that feature off so unrelated features still run and the framework's startup report names the failure. Keep per-tick and per-frame hooks minimal, and defer startup work that can wait.
+* **Patch with AOB scans, never fixed addresses:** Locate game code with AOB patterns (`core.AOBScan`, `utils.AOBExtract`), resolved once at startup. Check once, offline, that each pattern matches exactly one place in both Stronghold Crusader and Crusader Extreme 1.41; at runtime `core.AOBScan` is enough. If a pattern is missing or ambiguous, log an `ERROR` and leave that feature off so unrelated features still run and the framework's startup report names the failure. Keep per-tick and per-frame hooks minimal, and defer startup work that can wait.
 * **Write data only through `userdata`:** Installed module and plugin files are read-only. Store persistent per-user files through `userdata.interface()`.
 * **Use the game's language:** Read `data.version.getGameLanguage()` (after `afterInit`) for in-game text instead of adding an extension language option. Keep launcher descriptions and locale strings short and focused on current behaviour.
 * **Do not hash package files:** Identify active setups by extension versions and effective settings (or `data.version.getDigest()`), not by hashing installed files.
@@ -104,9 +104,10 @@ Example of finding and patching game code safely:
 
 ```lua
 local function applyFeaturePatch()
-  local addr, reason = core.AOBScanUnique("8B 4D 08 83 C1 04 51")
-  if not addr then
-    log(ERROR, "Feature patch skipped: signature " .. reason)
+  -- The pattern was checked offline to match once in Crusader and in Extreme.
+  local ok, addr = pcall(core.AOBScan, "8B 4D 08 83 C1 04 51")
+  if not ok then
+    log(ERROR, "My feature is off: its game code was not found")
     return
   end
 
