@@ -8,7 +8,7 @@ This tutorial assumes you have created a UCP3 Plugin through the GUI first.
 
 See [Creating a Plugin](../../Modding-with-UCP/Creating-Extensions/Creating-a-Plugin.md). Add `aiSwapper` to your plugin's dependencies.
 
-To edit an AI's values, castles and other files, use the **[AI Toolkit](https://github.com/Schlossgespensty/AI-Toolkit/releases/latest)**, the official editor for UCP AIs. Download the `windows-x64` zip from the latest release; the Toolkit updates itself from there. Everything it edits can also be edited by hand, as described below.
+Use the **[AI Toolkit](https://github.com/Schlossgespensty/AI-Toolkit)** ([latest release](https://github.com/Schlossgespensty/AI-Toolkit/releases/latest)) — the editor for AI characters, castles and values, which updates itself. Download the `windows-x64` zip from its releases page. Everything it edits can also be edited by hand, as described below.
 
 Once you have your plugin, you can begin adding your AI files to it.
 

@@ -16,8 +16,8 @@ An AI lord follows a set of priorities and states: when it recruits, what it sel
     * The complete guide on how to create your own custom AI lord from scratch using the UCP3 plugin format.
 * **[AI Character Parameters (AIC)](./AI-Lords/AI-Character-Parameters.md)**
     * The complete reference of every value that defines an AI's personality, economy, and military strategy, including the values that modules add.
-* **[AI Toolkit](https://github.com/Schlossgespensty/AI-Toolkit/releases/latest)**
-    * The official editor for UCP AIs. Download the `windows-x64` zip from the latest release; the Toolkit updates itself from there.
+* **[AI Toolkit](https://github.com/Schlossgespensty/AI-Toolkit)** ([latest release](https://github.com/Schlossgespensty/AI-Toolkit/releases/latest))
+    * The editor for AI characters, castles and values, which updates itself. Download the `windows-x64` zip from the latest release.
 * **[AI Targeting Types](./AI-Lords/AI-Targeting-Types.md)**
     * Explains how different AIs choose who to attack based on the crucial `TargetChoice` parameter.
 
