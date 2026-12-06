@@ -63,6 +63,31 @@ options:
       value: normal # Default value
 ```
 
+### Where your options appear: `category`
+
+An option or a `GroupBox` can carry a `category`: the path of headings under which the launcher's Customisations page shows it. The launcher merges headings that have exactly the same text, so options from many extensions share one tree.
+
+* **Use the shared headings.** Place your options by what they do for the player, under the existing top-level headings: **AI**, **Balance Changes**, **Bugfixes**, **Quality of Life**, **Stability** and **Start resources**, and the subheadings below them (for example *Quality of Life → Display and camera* or *Bugfixes → Lobby and multiplayer*).
+* **Don't add a heading named after your extension.** Your module's name is already shown on its options; a top-level heading per module turns the page into a long list.
+* **Match the text in every language.** Write each heading as a locale key (`'{{qol}}'`) and give it the same text as an extension that already uses that heading, in each of your locale files. A heading that differs by one character becomes a new heading.
+* **Keep headings short.** If a heading gets more than about five entries, look for a subheading by purpose; above ten, split it.
+
+```yaml
+# options.yml
+- display: GroupBox
+  category: ['{{qol}}', '{{cat_economy_controls}}']
+  header: '{{group}}'
+  children:
+    - url: myModule.enabled
+      # ...
+```
+
+```yaml
+# locale/en.yml
+qol: Quality of Life
+cat_economy_controls: Economy controls
+```
+
 ---
 
 ## `config.yml`: Demanding Configurations
