@@ -27,6 +27,12 @@ Want to jump in and get the best possible Crusader experience?
 **► [Installation Guide](User-Guides/Getting-Started/Installation.md)**
     * For a clean and trouble-free installation of the UCP.
 
+**► [Configuration Guide](User-Guides/Getting-Started/Configuration-Guide.md)**
+    * Find, install and set up content in the launcher.
+
+**► [Features](User-Guides/Features.md)**
+    * Everything the UCP can do, with every extension in the Store.
+
 **► [Stronghold Crusader Wiki](Stronghold-Crusader-Wiki.md)**
     * Deepen your knowledge of units, buildings, and game mechanics to improve your strategies.
 
@@ -39,6 +45,9 @@ Want to create your own content for Stronghold Crusader?
 
 **► [AI Editing Tutorial](Stronghold-Crusader-Wiki/AI-Lords/AI-Editing-Tutorial.md)**
     * A deep dive into creating and customizing AI lords, the heart of many mods.
+
+**► [AI Character Parameters](Stronghold-Crusader-Wiki/AI-Lords/AI-Character-Parameters.md)**
+    * Every value that shapes an AI's personality, and what it does in the game. Edit them with the [AI Toolkit](https://github.com/Schlossgespensty/AI-Toolkit/releases/latest).
 
 ### For Developers
 

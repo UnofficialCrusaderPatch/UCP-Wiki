@@ -4,9 +4,11 @@ New to the UCP and not sure where to start? Here are some recommended plugins an
 
 ## For the Purist: The Vanilla+ Experience
 
-This setup aims to preserve the original feel of Stronghold Crusader while fixing bugs and adding subtle improvements.
+This setup aims to preserve the original feel of Stronghold Crusader while fixing bugs and adding subtle improvements. The three UCP3 setups are one family: only one is active at a time, and you can switch between them in the **Content** tab (see the [Configuration Guide](Configuration-Guide.md)).
 
-* **UCP Default Plugin:** This is the absolute bare minimum. It applies crucial bug fixes and enables the UCP framework but makes almost no changes to gameplay. This is the most vanilla-like experience possible.
+* **UCP3 Basics + Fixes:** The setup every new installation starts with. It uses the UCP2 default settings with their AI files and fixed vanilla castles, and switches on a set of reviewed bug fixes. Each fix can be switched off in Customisations.
+* **UCP3 Basics:** The same without the bug fixes.
+* **UCP3 Recommended:** UCP3 Basics + Fixes plus Conquering Arabia textures, the lobby options of Interface and Visual Fixes, and Build Over Workers, which lets you place buildings where your workers stand.
 * **Vanilla Retraced Unlocked:** A complete overhaul of the vanilla experience. The Skirmish Trail is upgraded with stronger AI and improved castles, some vanilla maps are replaced with better versions, and the AI is stronger overall. It's the way vanilla was meant to be played.
 
 ## For the Challenger: A Fierce AI Experience
@@ -25,7 +27,7 @@ Experience Stronghold Crusader in a completely new way with this immersive total
 
 Change the look and feel of the game with these high-quality texture packs.
 
-* **Conquering Europe & Conquering Christmas by Monsterfish:** These beautiful texture packs replace the game's visuals with new themes. They can be used with any other gameplay or AI mod.
+* **Conquering Arabia, Conquering Europe & Conquering Christmas by Monsterfish:** These beautiful texture packs replace the game's visuals with new themes. They can be used with any other gameplay or AI mod.
 
 ## For the Competitor: Multiplayer Setup
 

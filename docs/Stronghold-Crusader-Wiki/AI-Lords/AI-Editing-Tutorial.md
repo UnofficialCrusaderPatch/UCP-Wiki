@@ -8,6 +8,8 @@ This tutorial assumes you have created a UCP3 Plugin through the GUI first.
 
 See [Creating a Plugin](../../Modding-with-UCP/Creating-Extensions/Creating-a-Plugin.md). Add `aiSwapper` to your plugin's dependencies.
 
+Use the **[AI Toolkit](https://github.com/Schlossgespensty/AI-Toolkit)** ([latest release](https://github.com/Schlossgespensty/AI-Toolkit/releases/latest)) — the editor for AI characters, castles and values, which updates itself. Download the `windows-x64` zip from its releases page. Everything it edits can also be edited by hand, as described below.
+
 Once you have your plugin, you can begin adding your AI files to it.
 
 ---
@@ -75,7 +77,7 @@ This file contains metadata about your AI.
 ```
 
 ### `character.json` (Required)
-This is the heart of your AI's personality, replacing the old `.aic` files. It contains all the key-value pairs that define the AI's behavior.
+This is the heart of your AI's personality, replacing the old `.aic` files. Its lowercase `aic` object contains the key-value pairs that define the AI's behavior. AIC Loader can also load separate personality files without replacing a character.
 
 For a full list of parameters and what they do, see these essential resources:
 * [AI Character Parameters (AIC)](AI-Character-Parameters.md)
@@ -88,9 +90,24 @@ For a full list of parameters and what they do, see these essential resources:
     "LowestPopularity": 5000,
     "AttUnitMain1": "Swordsman",
     "AttMaxEngineers": 16
+  },
+  "lord": {
+    "Type": "Europ",
+    "DotColour": "Yellow",
+    "DotCount": 3
+  },
+  "startTroops": {
+    "normal": { "EuropArcher": 5, "Spearman": 3 },
+    "crusader": { "EuropArcher": 10, "Tunneler": 2 }
   }
 }
 ```
+
+* **`aic`** holds the personality values.
+* **`lord`** sets the lord's type (`Europ` or `Arab`) and the strength dots shown in the lord selection. To use it, set `"lord": true` under `switched` in `meta.json`.
+* **`startTroops`** sets the troops the lord starts with, per game mode (`normal`, `crusader`, `deathmatch`). To use it, set `"startTroops": true` under `switched` in `meta.json`.
+
+**Values from modules:** some modules add their own `aic` fields, for example AIC Tactics, Running Units, AI: Ox Tethers or AI: AIV Troop Behaviour. A field only works while its module is active, so add that module to your plugin's dependencies too. Some modules also have a setting that must allow per-AI values. Starting tunnelers (`Tunneler` in `startTroops`) need `aiSwapper` 1.5.0 or newer. The [parameter reference](AI-Character-Parameters.md) lists which module adds which field.
 
 ### Portraits (Optional)
 * `portrait.png`: The main portrait of the lord shown in the lobby.
