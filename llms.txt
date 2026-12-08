@@ -1,0 +1,23 @@
+# UCP Wiki
+
+> Documentation for the Unofficial Crusader Patch (UCP), a modding framework for Stronghold Crusader and Stronghold Crusader Extreme 1.41. UCP3 loads Lua extensions: modules, which may patch game code, and plugins, which add content and configuration. Players install it through the UCP3 GUI launcher and get extensions from the Extension Store.
+
+Every page is plain Markdown under `docs/`; the links below are their raw sources.
+
+## Players
+
+- [Home](https://raw.githubusercontent.com/UnofficialCrusaderPatch/UCP-Wiki/main/docs/Home.md): what the UCP is and where to start
+- [Getting started](https://raw.githubusercontent.com/UnofficialCrusaderPatch/UCP-Wiki/main/docs/User-Guides/Getting-Started.md): installation, configuration and recommended setups
+- [Installation](https://raw.githubusercontent.com/UnofficialCrusaderPatch/UCP-Wiki/main/docs/User-Guides/Getting-Started/Installation.md): launcher and framework install
+
+## Extension authors and AI agents
+
+- [Creating extensions](https://raw.githubusercontent.com/UnofficialCrusaderPatch/UCP-Wiki/main/docs/Modding-with-UCP/Creating-Extensions.md): plugins vs. modules, guides and owner modules to reuse
+- [Extension file reference](https://raw.githubusercontent.com/UnofficialCrusaderPatch/UCP-Wiki/main/docs/Modding-with-UCP/Creating-Extensions/Extension-File-Reference.md): `definition.yml`, `options.yml`, `config.yml`, `locale/` and other files
+- [UCP agent guide](https://raw.githubusercontent.com/UnofficialCrusaderPatch/ucp-agent-guide/main/AGENTS.md): framework API, sandbox, Store packaging, version and Store rules
+- [Extension Store](https://github.com/UnofficialCrusaderPatch/UCP3-extensions-store): recipe of published extensions, one branch per framework version
+
+## Optional
+
+- [Framework architecture](https://raw.githubusercontent.com/UnofficialCrusaderPatch/UCP-Wiki/main/docs/Modding-with-UCP/Creating-Extensions/Framework-Architecture.md): how the UCP loads into the game and loads extensions
+- [Changelog](https://raw.githubusercontent.com/UnofficialCrusaderPatch/UCP-Wiki/main/docs/Changelog.md): changes per UCP release

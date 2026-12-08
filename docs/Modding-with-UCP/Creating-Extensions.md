@@ -37,6 +37,8 @@ Here are the guides to help you build your own extension.
 ---
 ## Use what already exists
 
+Extension authors and AI agents: the [UCP agent guide](https://github.com/UnofficialCrusaderPatch/ucp-agent-guide) holds the framework API, Store packaging and version rules in one place.
+
 Before writing custom hooks or loaders, check the [UCP3 API map](https://github.com/UnofficialCrusaderPatch/ucp-agent-guide/blob/main/docs/where-to-find.md) and [common mistakes](https://github.com/UnofficialCrusaderPatch/ucp-agent-guide/blob/main/docs/mistakes.md). Reuse the framework and the modules that own common subsystems:
 
 * **Text and files:** `textResourceModifier` ([`ucp_textResourceModifier`](https://github.com/UnofficialCrusaderPatch/ucp_textResourceModifier), native text and encoding) and `files` ([`extension-files`](https://github.com/UnofficialCrusaderPatch/extension-files), file overrides and extra map directories).
