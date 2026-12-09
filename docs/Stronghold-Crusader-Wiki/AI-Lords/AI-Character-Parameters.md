@@ -360,6 +360,24 @@ Details: [configuration-allies.md](https://github.com/UnofficialCrusaderPatch/ex
 | `AICTactics_AllyReliefEnds` | List of `Threatened`, `WaveReady`, `AllyCalm` | All three | Early-return triggers: own home threatened, own attack/wave ready, or ally calm for a month. Without `WaveReady`, the AI recruits and attacks with its remaining home troops. |
 | `AICTactics_AllyReliefPauseMonths` | `0–120` months | `3` | Months after a relief before helping unasked again. |
 
+#### Stock limits
+
+Each field gives this AI its own stock limit for one good. Above it the AI sells the rest, as the game does above `MaxResourceOther` or `MaxEquipment`. An empty field keeps that game value. Flour always uses `MaxResourceOther`. With ally goods on, allies send this AI no more than it can keep.
+
+| Field | Values | Default | What it does |
+| :--- | :--- | :--- | :--- |
+| `AICTactics_MaxHops` | `0` or more | `MaxResourceOther` | Most hops the AI keeps before it sells the rest. |
+| `AICTactics_MaxIron` | `0` or more | `MaxResourceOther` | Most iron the AI keeps before it sells the rest. |
+| `AICTactics_MaxPitch` | `0` or more | `MaxResourceOther` | Most pitch the AI keeps before it sells the rest. |
+| `AICTactics_MaxBows` | `0` or more | `MaxEquipment` | Most bows the AI keeps before it sells the rest. |
+| `AICTactics_MaxCrossbows` | `0` or more | `MaxEquipment` | Most crossbows the AI keeps before it sells the rest. |
+| `AICTactics_MaxSpears` | `0` or more | `MaxEquipment` | Most spears the AI keeps before it sells the rest. |
+| `AICTactics_MaxPikes` | `0` or more | `MaxEquipment` | Most pikes the AI keeps before it sells the rest. |
+| `AICTactics_MaxMaces` | `0` or more | `MaxEquipment` | Most maces the AI keeps before it sells the rest. |
+| `AICTactics_MaxSwords` | `0` or more | `MaxEquipment` | Most swords the AI keeps before it sells the rest. |
+| `AICTactics_MaxLeatherArmor` | `0` or more | `MaxEquipment` | Most leather armour the AI keeps before it sells the rest. |
+| `AICTactics_MaxMetalArmor` | `0` or more | `MaxEquipment` | Most metal armour the AI keeps before it sells the rest. |
+
 #### Older AIC Tactics fields
 
 Older AI files may still use these fields:
