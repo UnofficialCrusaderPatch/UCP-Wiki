@@ -23,6 +23,7 @@
 | AI Lords Guide | [`docs/Stronghold-Crusader-Wiki/AI-Lords.md`](docs/Stronghold-Crusader-Wiki/AI-Lords.md) |
 | Create a Mod | [`docs/Modding-with-UCP/Creating-Extensions/Creating-a-Plugin.md`](docs/Modding-with-UCP/Creating-Extensions/Creating-a-Plugin.md) |
 | Developer Zone | [`docs/Developer-Zone.md`](docs/Developer-Zone.md) |
+| Agent Guide | [`UnofficialCrusaderPatch/ucp-agent-guide`](https://github.com/UnofficialCrusaderPatch/ucp-agent-guide) (extension authors and AI agents) |
 | Project Roadmap | [`docs/Project.md`](docs/Project.md) |
 
 The custom website generates the sidebar automatically from the file structure.
