@@ -12,5 +12,8 @@ This section delves into the core systems that govern how Stronghold Crusader wo
 * **[Unit Power Table](./Game-Mechanics/Unit-Power-Table.md)**
     * Reveals the hidden "power" value assigned to each unit. This value is used by the AI to assess army strength and is a crucial component of the "Balanced" targeting type.
 
+* **[Fire](./Game-Mechanics/Fire.md)**
+    * Which buildings burn, what lights them, how much a burning building loses and how the fire watch puts fires out - read from the game code.
+
 * **[Game Data Reference](./Game-Mechanics/Game-Data-Reference.md)**
     * A reference for the various internal names (enums) for units, resources, buildings, and more. Essential for configuring AI files (`character.json`) and understanding UCP-related scripts.
